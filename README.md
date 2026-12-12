@@ -1,2 +1,20 @@
 # Cuarto-Lote
 Cuarto lote de ejercicios de Leetcode (easy)
+
+Ejercicio 231: Para este ejercicio primero se verifica si "n" es menor o igual a 0 para devolver false. Después se declara la variable i inicializada en 1 y mediante un ciclo while se multiplica i por 2 en cada iteración mientras i sea menor que "n", y al finalizar se regresa el booleano "i==n" para determinar si el número es una potencia de dos.
+
+Ejercicio 234: Para este ejercicio se crea un ArrayList llamado "valores" y se recorre la lista agregando el valor de cada nodo al arreglo hasta que "actual" sea null. Después se declaran dos variables "izquierda" en 0 y "derecha" en valores.size()-1, y con un ciclo while se van comparando los elementos de los extremos hacia el centro, si encuentra que no son iguales devuelve false, y si termina el recorrido sin diferencias regresa true.
+
+Ejercicio 242: Para este ejercicio se comprueba primero si la longitud de la cadena "s" y "t" es diferente para descartar cadenas con distintos numeros de caracteres. Después se convierten ambas cadenas a arreglos de caracteres "letrasS" y "letrasT", se ordenan alfabéticamente con Arrays.sort() y finalmente se devuelve el resultado de comparar con Arrays.equals() si ambos arreglos ordenados son iguales. Se uso la biblioteca Arrays para poder ordenar alfabeticamente los arreglos, esta biblioteca contiene multiples herramientas y funciones para manipular los arrays, "ordenar, buscar, comparar o convertir"
+
+Ejercicio 258: Para este ejercicio se utiliza un ciclo while que se repite mientras "num" sea mayor o igual a 10\. Dentro se inicializa la variable "suma" en 0 y con un ciclo interno se toma cada dígito con el módulo 10 para ir sumándolo a "suma" y se actualiza "num" dividiéndolo entre 10, repitiendo el proceso hasta reducir el número a un solo dígito y se regresa "num".
+
+Ejercicio 263: Para este ejercicio primero se valida si "n" es menor o igual a 0 devolviendo false. Luego se divide sucesivamente entre 2, 3 y 5 mediante tres ciclos while mientras el residuo sea 0 (n%2==0, n%3==0, n%5==0) para reducir el número, y finalmente se regresa la condición booleana "n==1" para confirmar si sus únicos factores primos eran 2, 3 o 5.
+
+Ejercicio 268: Para este ejercicio se ordena primero el arreglo "nums" con Arrays.sort(). Se comprueba si el primer elemento nums[0] es diferente de 0 para devolver 0 de inmediato. Luego se recorre el arreglo con un ciclo for comparando si nums[i+1] es diferente de nums[i]+1; si encuentra el salto regresa nums[i]+1, y si el ciclo termina sin encontrar faltantes se regresa nums.length.Se uso la biblioteca Arrays para poder ordenar sucesivamente los arreglos desde 0 hasta n, esta biblioteca contiene multiples herramientas y funciones para manipular los arrays, "ordenar, buscar, comparar o convertir"
+
+Ejercicio 278: Para este ejercicio se declara la variable "izquierda" inicializada en 1 y "derecha" en n para realizar una búsqueda binaria. Mientras izquierda sea menor que derecha, se calcula la posición "medio" y se evalúa con isBadVersion(medio); si es verdadero se actualiza derecha con "medio", de lo contrario izquierda se iguala a medio+1, y al terminar el ciclo se regresa "izquierda", para saber cual es el "first bad version".
+
+Ejercicio 283: Para este ejercicio se declara la variable "posicion" inicializada en 0 y se recorre el arreglo "nums" con un ciclo for. Si el elemento actual es diferente de 0 se asigna a la posición indicada por "posicion" y se incrementa en 1 esta variable. Después, con un segundo ciclo for que va desde "posicion" hasta el final del arreglo, se rellenan los elementos sobrantes con 0.
+
+Ejercicio 387: Para este ejercicio se recorre la cadena "s" con un ciclo for externo en i e inicializando la variable "contador" en 1. Con un segundo ciclo for en j se compara si el carácter en i es igual al carácter en j (verificando que i!=j) para incrementar "contador", y si al terminar la búsqueda interna contador es igual a 1 se devuelve el índice i como el primer carácter único, y si no se encuentra ninguno regresa -1.
